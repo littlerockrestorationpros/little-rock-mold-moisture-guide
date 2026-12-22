@@ -44,3 +44,8 @@ If the moisture came from a burst pipe or appliance failure, the drying sequence
 ## Local help
 
 Little Rock Restoration Pros helps homeowners across Little Rock and Pulaski County with mold, moisture and the water damage behind it. Call **(501) 300-1862**, or visit https://littlerockrestorationpros.com to review the services and choose your next step.
+
+
+If moisture followed a fire or smoke incident, our [fire damage restoration services](https://littlerockrestorationpros.com/services/fire-damage-restoration-little-rock-ar) page explains how clean-up and drying fit together after the fire is out.
+
+![Restoration service van equipment in Little Rock](https://littlerockrestorationpros.com/assets/images/emergency-restoration-service-van-equipment-little-rock-ar.jpg)
