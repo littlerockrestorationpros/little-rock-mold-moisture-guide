@@ -49,3 +49,8 @@ Little Rock Restoration Pros helps homeowners across Little Rock and Pulaski Cou
 If moisture followed a fire or smoke incident, our [fire damage restoration services](https://littlerockrestorationpros.com/services/fire-damage-restoration-little-rock-ar) page explains how clean-up and drying fit together after the fire is out.
 
 ![Restoration service van equipment in Little Rock](https://littlerockrestorationpros.com/assets/images/emergency-restoration-service-van-equipment-little-rock-ar.jpg)
+
+
+## Try the interactive checker
+
+Not sure how serious the moisture in your home is? Answer a few questions in our free [home moisture and mold risk checker](moisture-mold-risk-checker.html) and get a practical next-steps checklist for your situation.
