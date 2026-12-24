@@ -54,3 +54,6 @@ If moisture followed a fire or smoke incident, our [fire damage restoration serv
 ## Try the interactive checker
 
 Not sure how serious the moisture in your home is? Answer a few questions in our free [home moisture and mold risk checker](moisture-mold-risk-checker.html) and get a practical next-steps checklist for your situation.
+
+
+For practical ranges, ventilation and dehumidifier advice, read our [indoor humidity and mold prevention guide for Little Rock](humidity-mold-prevention.html).
