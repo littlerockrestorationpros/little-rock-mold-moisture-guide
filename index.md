@@ -60,3 +60,6 @@ For practical ranges, ventilation and dehumidifier advice, read our [indoor humi
 
 
 Update: after heavy rain, check the back of bathroom vanities for slow trap leaks before odours spread. For crawl-space moisture, our [crawl space moisture and mold guide on Issuu](https://issuu.com/littlerockrestorationpros/docs/crawl_space_moisture_and_mold_in_little_rock) explains what to look for under floors. If growth keeps returning, arrange [mold remediation little rock](https://littlerockrestorationpros.com/services/mold-remediation-little-rock-ar) and call (501) 300-1862.
+
+
+January 2 check: run a dry tissue around the toilet supply valve in Little Rock and check it again after one flush. A damp tissue means a slow drip. Related notes: [our About.me profile](https://about.me/littlerockrestorationpros). Call (501) 300-1862.
